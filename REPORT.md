@@ -1,6 +1,6 @@
 # ✈️ Flugsuche Deutschland ⇄ Santiago de Chile
 
-Stand: **03.12.2026 20:09** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tage · max. 30 h pro Richtung · Push unter 750 €
+Stand: **04.12.2026 07:11** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tage · max. 30 h pro Richtung · Push unter 750 €
 
 ## Beste Angebote
 
@@ -53,10 +53,9 @@ Stand: **03.12.2026 20:09** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tag
 | 22.07. | 19.08. | **776 €** | HAM | IB, 1 Umstieg(e), 22 h | 02.12. 20:13 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-07-22+through+2027-08-19&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270722/270819/?adultsv2=1&cabinclass=economy) |
 | 25.07. | 22.08. | **776 €** | HAM | IB, 1 Umstieg(e), 20 h | 03.12. 08:38 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-07-25+through+2027-08-22&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270725/270822/?adultsv2=1&cabinclass=economy) |
 | 28.07. | 25.08. | **776 €** | HAM | IB, 1 Umstieg(e), 20 h | 03.12. 08:38 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-07-28+through+2027-08-25&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270728/270825/?adultsv2=1&cabinclass=economy) |
-| 31.07. | 28.08. | **1.266 €** | HAM | TK, 2 Umstieg(e), 25 h | gerade eben | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-07-31+through+2027-08-28&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270731/270828/?adultsv2=1&cabinclass=economy) |
-| 03.08. | 31.08. | **966 €** | BER | IB, 1 Umstieg(e), 20 h | gerade eben | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-08-03+through+2027-08-31&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270803/270831/?adultsv2=1&cabinclass=economy) |
-| 06.08. | 03.09. | **1.061 €** | HAM | IB, 1 Umstieg(e), 25 h | 26.11. 07:12 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-08-06+through+2027-09-03&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270806/270903/?adultsv2=1&cabinclass=economy) |
-| 09.08. | 06.09. | **953 €** | BER | IB, 1 Umstieg(e), 18 h | 26.11. 07:12 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-08-09+through+2027-09-06&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270809/270906/?adultsv2=1&cabinclass=economy) |
+| 31.07. | 28.08. | **1.266 €** | HAM | TK, 2 Umstieg(e), 25 h | 03.12. 20:12 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-07-31+through+2027-08-28&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270731/270828/?adultsv2=1&cabinclass=economy) |
+| 03.08. | 31.08. | **966 €** | BER | IB, 1 Umstieg(e), 20 h | 03.12. 20:12 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-08-03+through+2027-08-31&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270803/270831/?adultsv2=1&cabinclass=economy) |
+| 06.08. | 03.09. | **1.111 €** | FRA | BA, 2 Umstieg(e), 28 h | gerade eben | [Google](https://www.google.com/travel/flights?q=Flights+from+FRA+to+SCL+on+2027-08-06+through+2027-09-03&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/fra/scl/270806/270903/?adultsv2=1&cabinclass=economy) |
 | 12.08. | 09.09. | **1.076 €** | FRA | BA, 2 Umstieg(e), 24 h | 26.11. 19:02 | [Google](https://www.google.com/travel/flights?q=Flights+from+FRA+to+SCL+on+2027-08-12+through+2027-09-09&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/fra/scl/270812/270909/?adultsv2=1&cabinclass=economy) |
 | 15.08. | 12.09. | **956 €** | HAM | IB, 1 Umstieg(e), 20 h | 26.11. 19:02 | [Google](https://www.google.com/travel/flights?q=Flights+from+HAM+to+SCL+on+2027-08-15+through+2027-09-12&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ham/scl/270815/270912/?adultsv2=1&cabinclass=economy) |
 | 18.08. | 15.09. | **953 €** | BER | IB, 1 Umstieg(e), 20 h | 27.11. 07:14 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-08-18+through+2027-09-15&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270818/270915/?adultsv2=1&cabinclass=economy) |
@@ -70,6 +69,7 @@ Stand: **03.12.2026 20:09** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tag
 
 | Zeitpunkt | Bestpreis | Reise |
 |---|---|---|
+| 2026-12-04 07:11 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-03 20:09 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-03 08:33 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-02 20:10 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
