@@ -1,13 +1,13 @@
 # ✈️ Flugsuche Deutschland ⇄ Santiago de Chile
 
-Stand: **14.12.2026 08:11** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tage · max. 30 h pro Richtung · Push unter 750 €
+Stand: **14.12.2026 19:31** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tage · max. 30 h pro Richtung · Push unter 750 €
 
 ## Beste Angebote
 
 | # | Preis | Hin | Zurück | Tage | Typ | Strecke | Hinweise |
 |---|---|---|---|---|---|---|---|
 | 1 | **773 €** | 07.07. | 04.08. | 28 | Google live | **Hin:** BER→SCL 07.07. 06:35 IB (1 Umstieg(e), 14 h)<br>**Zurück:** SCL→BER am 04.08. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-07-07+through+2027-08-04&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270707/270804/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-07-07/2027-08-04) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-07-07/2027-08-04) | Google-Preis vom 09.12. 19:32 (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
-| 2 | **773 €** | 01.06. | 29.06. | 28 | Google live | **Hin:** BER→SCL 01.06. 06:35 IB (1 Umstieg(e), 12 h)<br>**Zurück:** SCL→BER am 29.06. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-01+through+2027-06-29&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270601/270629/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-06-01/2027-06-29) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-06-01/2027-06-29) | Google-Preis vom 06.12. 18:58 (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
+| 2 | **773 €** | 01.06. | 29.06. | 28 | Google live | **Hin:** BER→SCL 01.06. 06:35 IB (1 Umstieg(e), 12 h)<br>**Zurück:** SCL→BER am 29.06. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-01+through+2027-06-29&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270601/270629/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-06-01/2027-06-29) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-06-01/2027-06-29) | Live-Preis Google Flights (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
 | 3 | **773 €** | 13.06. | 11.07. | 28 | Google live | **Hin:** BER→SCL 13.06. 06:35 IB (1 Umstieg(e), 14 h)<br>**Zurück:** SCL→BER am 11.07. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-13+through+2027-07-11&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270613/270711/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-06-13/2027-07-11) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-06-13/2027-07-11) | Google-Preis vom 07.12. 19:15 (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
 | 4 | **773 €** | 16.06. | 14.07. | 28 | Google live | **Hin:** BER→SCL 16.06. 06:35 IB (1 Umstieg(e), 14 h)<br>**Zurück:** SCL→BER am 14.07. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-16+through+2027-07-14&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270616/270714/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-06-16/2027-07-14) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-06-16/2027-07-14) | Google-Preis vom 07.12. 19:15 (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
 | 5 | **773 €** | 19.06. | 17.07. | 28 | Google live | **Hin:** BER→SCL 19.06. 06:35 IB (1 Umstieg(e), 14 h)<br>**Zurück:** SCL→BER am 17.07. (Zeiten in Google Flights prüfen)<br>[Google Flights](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-19+through+2027-07-17&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270619/270717/?adultsv2=1&cabinclass=economy) · [Kiwi](https://www.kiwi.com/de/search/results/BER/SCL/2027-06-19/2027-07-17) · [Skiplagged](https://skiplagged.com/flights/BER/SCL/2027-06-19/2027-07-17) | Google-Preis vom 08.12. 07:16 (inkl. Handgepäck), Rückflugzeiten nicht geprüft |
@@ -32,8 +32,8 @@ Stand: **14.12.2026 08:11** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tag
 
 | Hin | Zurück | Preis | ab | Flug hin | geprüft | Links |
 |---|---|---|---|---|---|---|
-| 01.06. | 29.06. | **773 €** | BER | IB, 1 Umstieg(e), 18 h | 06.12. 18:58 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-01+through+2027-06-29&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270601/270629/?adultsv2=1&cabinclass=economy) |
-| 04.06. | 02.07. | **1.076 €** | FRA | BA, 2 Umstieg(e), 28 h | 06.12. 18:58 | [Google](https://www.google.com/travel/flights?q=Flights+from+FRA+to+SCL+on+2027-06-04+through+2027-07-02&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/fra/scl/270604/270702/?adultsv2=1&cabinclass=economy) |
+| 01.06. | 29.06. | **773 €** | BER | IB, 1 Umstieg(e), 18 h | gerade eben | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-01+through+2027-06-29&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270601/270629/?adultsv2=1&cabinclass=economy) |
+| 04.06. | 02.07. | **1.132 €** | FRA | LA, 1 Umstieg(e), 21 h | gerade eben | [Google](https://www.google.com/travel/flights?q=Flights+from+FRA+to+SCL+on+2027-06-04+through+2027-07-02&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/fra/scl/270604/270702/?adultsv2=1&cabinclass=economy) |
 | 13.06. | 11.07. | **773 €** | BER | IB, 1 Umstieg(e), 20 h | 07.12. 19:15 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-13+through+2027-07-11&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270613/270711/?adultsv2=1&cabinclass=economy) |
 | 16.06. | 14.07. | **773 €** | BER | IB, 1 Umstieg(e), 20 h | 07.12. 19:15 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-16+through+2027-07-14&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270616/270714/?adultsv2=1&cabinclass=economy) |
 | 19.06. | 17.07. | **773 €** | BER | IB, 1 Umstieg(e), 20 h | 08.12. 07:16 | [Google](https://www.google.com/travel/flights?q=Flights+from+BER+to+SCL+on+2027-06-19+through+2027-07-17&curr=EUR&hl=de) · [Skyscanner](https://www.skyscanner.de/transport/flights/ber/scl/270619/270717/?adultsv2=1&cabinclass=economy) |
@@ -59,6 +59,7 @@ Stand: **14.12.2026 08:11** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tag
 
 | Zeitpunkt | Bestpreis | Reise |
 |---|---|---|
+| 2026-12-14 19:31 | 773 € | 773 € · 07.07.–04.08.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-14 08:11 | 773 € | 773 € · 07.07.–04.08.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-13 19:10 | 773 € | 773 € · 07.07.–04.08.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-12-13 08:10 | 773 € | 773 € · 07.07.–04.08.2027 (28 T) · BER→SCL / SCL→BER |
@@ -88,7 +89,6 @@ Stand: **14.12.2026 08:11** · Zeitraum 2027-06-01 bis 2027-09-30 · 21–35 Tag
 | 2026-12-01 08:27 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-11-30 19:13 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 | 2026-11-30 07:27 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
-| 2026-11-29 18:54 | 745 € | 745 € · 01.06.–29.06.2027 (28 T) · BER→SCL / SCL→BER |
 
 ---
 _Preise von Travelpayouts sind zwischengespeichert (bis ca. 48 h alt) und können beim Buchen abweichen. Bei getrennten Tickets haftet keine Airline für verpasste Anschlüsse – Puffer einplanen._
